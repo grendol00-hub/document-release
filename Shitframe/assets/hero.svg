@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="620" viewBox="0 0 1440 620" role="img" aria-labelledby="title desc">
+  <title id="title">Shitframe remote frame acceleration</title>
+  <desc id="desc">GTA VI on PS5 at 30 FPS, reconstructed by Shitframe into 60 FPS on Windows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070b16"/><stop offset="0.55" stop-color="#11132a"/><stop offset="1" stop-color="#190d28"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="12" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1440" height="620" rx="28" fill="url(#bg)"/>
+  <g opacity="0.12" stroke="#a5b4fc" stroke-width="1">
+    <path d="M0 80H1440M0 160H1440M0 240H1440M0 320H1440M0 400H1440M0 480H1440M0 560H1440"/>
+    <path d="M80 0V620M160 0V620M240 0V620M320 0V620M400 0V620M480 0V620M560 0V620M640 0V620M720 0V620M800 0V620M880 0V620M960 0V620M1040 0V620M1120 0V620M1200 0V620M1280 0V620M1360 0V620"/>
+  </g>
+  <text x="70" y="80" fill="#c4b5fd" font-family="Segoe UI,Arial" font-size="18" font-weight="600" letter-spacing="5">REMOTE FRAME ACCELERATION</text>
+  <text x="70" y="175" fill="white" font-family="Segoe UI,Arial" font-size="86" font-weight="800">SHITFRAME</text>
+  <text x="75" y="225" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="26">GTA VI on PS5. Reconstructed for your Windows display.</text>
+  <g font-family="Segoe UI,Arial" text-anchor="middle">
+    <rect x="70" y="300" width="270" height="175" rx="22" fill="#10182c" stroke="#3b82f6" stroke-width="2"/>
+    <text x="205" y="350" fill="#93c5fd" font-size="19" font-weight="600">PLAYSTATION 5</text>
+    <text x="205" y="414" fill="white" font-size="58" font-weight="800">30 FPS</text>
+    <text x="205" y="452" fill="#94a3b8" font-size="17">GTA VI · native source</text>
+    <rect x="1100" y="300" width="270" height="175" rx="22" fill="#25132f" stroke="#ec4899" stroke-width="2"/>
+    <text x="1235" y="350" fill="#f9a8d4" font-size="19" font-weight="600">WINDOWS DISPLAY</text>
+    <text x="1235" y="414" fill="white" font-size="58" font-weight="800">60 FPS</text>
+    <text x="1235" y="452" fill="#d8b4fe" font-size="17">reconstructed presentation</text>
+  </g>
+  <path d="M365 385H1075" stroke="url(#line)" stroke-width="4" stroke-dasharray="10 10"/>
+  <g filter="url(#glow)"><rect x="595" y="327" width="250" height="112" rx="24" fill="url(#accent)"/><text x="720" y="374" fill="white" font-family="Segoe UI,Arial" font-size="17" text-anchor="middle" letter-spacing="2">RECONSTRUCTION</text><text x="720" y="408" fill="white" font-family="Segoe UI,Arial" font-size="24" font-weight="700" text-anchor="middle">Shitframe Engine</text></g>
+  <g fill="#a5b4fc" font-family="Segoe UI,Arial" font-size="16" text-anchor="middle"><text x="720" y="510">ENCRYPTED REMOTE SESSION  ·  FRAME RECONSTRUCTION  ·  DISPLAY PACING</text><text x="720" y="548" fill="#94a3b8">No capture card. No HDMI chain. Just the console and your PC.</text></g>
+</svg>
